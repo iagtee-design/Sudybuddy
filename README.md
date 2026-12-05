@@ -61,3 +61,24 @@ It is expected that this project will produce a functional Study Buddy programme
 Conclusion
 
 We aim to design a daily usable programme for students to utilise for managing their school related work. Study Buddy will offer students an effective means by which to organise, review deadlines and manage school related work.**
+
+PEER Evaluation
+
+Euan Ross R. Nacario
+
+Participated actively in team discussions 3
+Contributed ideas during project conceptualization 3
+Completed assigned tasks responsibly 3
+Communicated effectively with teammates 3
+Assisted in developing the project proposal 3
+Demonstrated professionalism and cooperation 3
+
+Isaiah Antonio G. Tee
+
+Participated actively in team discussions 3
+Contributed ideas during project conceptualization 3
+Completed assigned tasks responsibly 3
+Communicated effectively with teammates 3
+Assisted in developing the project proposal 3
+Demonstrated professionalism and cooperation 3
+
